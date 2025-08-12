@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Quiz</title>
+  <style>
+    body {
+      background-image: url(https://blog.gale.com/wp-content/uploads/2024/07/iStock-1693812103.jpg);
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      padding: 20px;
+      text-align: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .container {
+      background-color: beige;
+      padding: 30px;
+      border-radius: 10px;
+      display: inline-block;
+      max-width: 500px;
+      opacity: 0.85;
+    }
+
+    h1 {
+      color: brown;
+    }
+
+    .question {
+      margin: 20px 0;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin: 5px 0;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: brown;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #result {
+      font-size: 18px;
+      margin-top: 15px;
+      color: darkblue;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🚀 Space Quiz 🚀</h1>
+
+    <div class="question">
+      <p>1. What is the closest planet to the Sun?</p>
+      <label><input type="radio" name="q1" value="a"> Venus</label>
+      <label><input type="radio" name="q1" value="b"> Mercury</label>
+      <label><input type="radio" name="q1" value="c"> Earth</label>
+    </div>
+
+    <div class="question">
+      <p>2. Which planet is known as the Red Planet?</p>
+      <label><input type="radio" name="q2" value="a"> Jupiter</label>
+      <label><input type="radio" name="q2" value="b"> Saturn</label>
+      <label><input type="radio" name="q2" value="c"> Mars</label>
+    </div>
+
+    <div class="question">
+      <p>3. How many moons does Earth have?</p>
+      <label><input type="radio" name="q3" value="a"> 1</label>
+      <label><input type="radio" name="q3" value="b"> 2</label>
+      <label><input type="radio" name="q3" value="c"> 3</label>
+    </div>
+
+    <div class="question">
+      <p>4. Which is the largest planet in the solar system?</p>
+      <label><input type="radio" name="q4" value="a"> Jupiter</label>
+      <label><input type="radio" name="q4" value="b"> Earth</label>
+      <label><input type="radio" name="q4" value="c"> Neptune</label>
+    </div>
+
+    <button onclick="checkAnswer()">Submit</button>
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function checkAnswer() {
+      const q1 = document.querySelector('input[name="q1"]:checked');
+      const q2 = document.querySelector('input[name="q2"]:checked');
+      const q3 = document.querySelector('input[name="q3"]:checked');
+      const q4 = document.querySelector('input[name="q4"]:checked');
+
+      let score = 0;
+      if (q1 && q1.value === 'b') score++; // Mercury
+      if (q2 && q2.value === 'c') score++; // Mars
+      if (q3 && q3.value === 'a') score++; // 1
+      if (q4 && q4.value === 'a') score++; // Jupiter
+
+      const total = 4;
+      const result = document.getElementById("result");
+      result.innerHTML = `You scored ${score} out of ${total}! 🌌`;
+    }
+  </script>
+
+</body>
+</html>
+

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Famous Space Explorers</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    body {
+        background: #0b0f1a;
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+    h1 {
+        text-align: center;
+        padding: 20px;
+        color: #00d9ff;
+    }
+    .flip-card {
+        background: transparent;
+        perspective: 1000px;
+        width: 100%;
+        height: 350px;
+    }
+    .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transition: transform 0.8s;
+        transform-style: preserve-3d;
+    }
+    .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+    }
+    .flip-card-front, .flip-card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    }
+    .flip-card-front {
+        background-color: #1a2238;
+    }
+    .flip-card-front img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .flip-card-back {
+        background-color: #1a2238;
+        color: white;
+        transform: rotateY(180deg);
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+    .flip-card-back h3 {
+        color: #00d9ff;
+    }
+</style>
+</head>
+<body>
+
+<h1>Famous Space Explorers</h1>
+
+<div class="container">
+    <div class="row g-4">
+        <div class="col-md-3 col-sm-6">
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcShXBmlIxVsiBs0aoWcNZ6ZYR5K43YQfEJuVGrM_tr6Twx5KMky-MHEhYEx7FCNbeH8m6nOsw-DpchOJIU" alt="Yuri Gagarin">
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Yuri Gagarin</h3>
+                        <p>First human in space (April 12, 1961) aboard Vostok 1.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_2,w_3840,h_1920,g_auto/dpr_auto/f_auto/q_auto:eco/v1/gettyimages-1141653869-2?_a=BAVAZGDX0" alt="Neil Armstrong">
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Neil Armstrong</h3>
+                        <p>First person to walk on the Moon during Apollo 11 in 1969.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="https://cdn.britannica.com/54/8354-050-B6B3B6EA/Valentina-Tereshkova-space-orbit-spacecraft-Vostok-6-June-1963.jpg" alt="Valentina Tereshkova">
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Valentina Tereshkova</h3>
+                        <p>First woman in space aboard Vostok 6 in 1963.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="https://www.asc-csa.gc.ca/images/astronautes/canadiens/retraites/chris-hadfield-id-229-og.jpg" alt="Chris Hadfield">
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Chris Hadfield</h3>
+                        <p>Canadian astronaut famous for ISS missions and social media outreach.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
